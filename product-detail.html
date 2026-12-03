@@ -1,0 +1,377 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0">
+  <title>Detail Produk – ALFRZ Sneakers</title>
+  
+  <!-- Google Fonts: Poppins -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+  
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="page-product-detail">
+
+  <!-- ==================== HEADER ==================== -->
+  <header id="header" class="site-header solid-header">
+    <div class="header-container">
+      <a href="index.html" class="header-logo" aria-label="ALFRZ Home">
+        <img src="https://aliffarras.page.gd/wp-content/uploads/2026/11/download__2_-removebg-preview.png" alt="ALFRZ Logo" class="logo-img">
+        <span class="logo-fallback-text">ALFRZ</span>
+      </a>
+
+      <nav class="main-nav" aria-label="Main Navigation">
+        <ul class="nav-list">
+          <li><a href="index.html" class="nav-link">Home</a></li>
+          <li><a href="products.html" class="nav-link active">Products</a></li>
+          <li><a href="about.html" class="nav-link">About Us</a></li>
+          <li><a href="contact.html" class="nav-link">Contact Us</a></li>
+        </ul>
+      </nav>
+
+      <div class="header-actions">
+        <button id="search-btn" class="action-btn" aria-label="Open Search">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <circle cx="11" cy="11" r="8"></circle>
+            <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+          </svg>
+        </button>
+
+        <button id="account-btn" class="action-btn" aria-label="Login / Account">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path>
+            <circle cx="12" cy="7" r="4"></circle>
+          </svg>
+        </button>
+
+        <a href="cart.html" id="cart-btn" class="action-btn cart-btn" aria-label="Shopping Cart">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"></path>
+            <line x1="3" y1="6" x2="21" y2="6"></line>
+            <path d="M16 10a4 4 0 0 1-8 0"></path>
+          </svg>
+          <span class="cart-badge">0</span>
+        </a>
+
+        <button id="mobile-menu-toggle" class="mobile-toggle" aria-label="Toggle Navigation Menu">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <line x1="3" y1="12" x2="21" y2="12"></line>
+            <line x1="3" y1="6" x2="21" y2="6"></line>
+            <line x1="3" y1="18" x2="21" y2="18"></line>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Drawer -->
+  <div id="mobile-drawer" class="mobile-drawer">
+    <div class="drawer-header">
+      <div class="drawer-brand">
+        <img src="https://aliffarras.page.gd/wp-content/uploads/2026/11/download__2_-removebg-preview.png" alt="ALFRZ Logo" class="drawer-logo-img">
+        <span class="drawer-logo-text">ALFRZ</span>
+      </div>
+      <button id="drawer-close-btn" class="drawer-close">&times;</button>
+    </div>
+    <ul class="drawer-nav">
+      <li><a href="index.html" class="drawer-link">Home</a></li>
+      <li><a href="products.html" class="drawer-link active">Products</a></li>
+      <li><a href="about.html" class="drawer-link">About Us</a></li>
+      <li><a href="contact.html" class="drawer-link">Contact Us</a></li>
+      <li><a href="blog.html" class="drawer-link">Blog</a></li>
+      <li><a href="cart.html" class="drawer-link">Keranjang Belanja</a></li>
+    </ul>
+    <div class="drawer-actions">
+      <button id="drawer-login-btn" class="btn btn-secondary drawer-btn">Login / Akun</button>
+    </div>
+  </div>
+  <div id="drawer-backdrop" class="drawer-backdrop"></div>
+
+  <!-- Breadcrumbs -->
+  <div class="detail-breadcrumb-wrap">
+    <div class="detail-container">
+      <nav class="breadcrumbs dark-text">
+        <a href="index.html">Home</a>
+        <span class="separator">/</span>
+        <a href="products.html">Products</a>
+        <span class="separator">/</span>
+        <span class="current" id="crumb-product-name">Detail Produk</span>
+      </nav>
+    </div>
+  </div>
+
+  <!-- ==================== MAIN PRODUCT DETAIL SECTION ==================== -->
+  <main class="detail-container product-detail-main" id="product-detail-view">
+    <div class="detail-layout">
+      <!-- Left: Image Gallery -->
+      <div class="detail-media">
+        <div class="detail-img-box">
+          <span class="badge-sale" id="detail-sale-badge">SALE</span>
+          <img src="" alt="" id="detail-main-img" class="detail-main-img">
+        </div>
+      </div>
+
+      <!-- Right: Product Info & Buy Controls -->
+      <div class="detail-info">
+        <span class="detail-brand-tag" id="detail-brand">BRAND</span>
+        <h1 class="detail-title" id="detail-title">Nama Produk</h1>
+
+        <div class="detail-rating">
+          <span class="stars">★★★★★</span>
+          <span class="rating-text">5.0 (28 Ulasan Terverifikasi)</span>
+        </div>
+
+        <div class="detail-price-box">
+          <span class="price-original" id="detail-price-original">Rp0</span>
+          <span class="price-sale" id="detail-price-sale">Rp0</span>
+          <span class="discount-pill" id="detail-discount-pill">HEMAT 15%</span>
+        </div>
+
+        <p class="detail-desc" id="detail-desc">Deskripsi produk...</p>
+
+        <!-- Size Selector -->
+        <div class="size-selector-wrap">
+          <div class="size-header">
+            <label class="size-label">Pilih Ukuran (EU):</label>
+            <span class="size-guide-link">Panduan Ukuran</span>
+          </div>
+          <div class="size-options" id="detail-sizes">
+            <!-- Dynamic sizes -->
+          </div>
+        </div>
+
+        <!-- Quantity & Add to Cart -->
+        <div class="purchase-controls">
+          <div class="qty-counter">
+            <button class="qty-btn" id="qty-minus">-</button>
+            <input type="number" id="qty-input" value="1" min="1" max="10" readonly>
+            <button class="qty-btn" id="qty-plus">+</button>
+          </div>
+          <button class="btn btn-primary btn-add-main" id="btn-add-to-cart">Add to Cart</button>
+          <button class="btn btn-secondary btn-buy-main" id="btn-buy-now">Buy Now</button>
+        </div>
+
+        <!-- Trust Badges / Perks -->
+        <div class="detail-perks">
+          <div class="perk-row">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path></svg>
+            <span>100% Original & Brand New in Box (BNIB) Terjamin</span>
+          </div>
+          <div class="perk-row">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="1" y="3" width="15" height="13"></rect><polygon points="16 8 20 8 23 11 23 16 16 16 16 8"></polygon><circle cx="5.5" cy="18.5" r="2.5"></circle><circle cx="18.5" cy="18.5" r="2.5"></circle></svg>
+            <span>Bebas Biaya Pengiriman ke Seluruh Kota di Indonesia</span>
+          </div>
+          <div class="perk-row">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="23 4 23 10 17 10"></polyline><polyline points="1 20 1 14 7 14"></polyline><path d="M3.51 9a9 9 0 0 1 14.85-3.36L23 10M1 14l4.64 4.36A9 9 0 0 0 20.49 15"></path></svg>
+            <span>Garansi Penukaran Ukuran Selama 10 Hari</span>
+          </div>
+        </div>
+
+        <!-- Specifications / Features List -->
+        <div class="detail-features-box">
+          <h4>Spesifikasi & Keunggulan</h4>
+          <ul id="detail-features-list">
+            <!-- Dynamic bullets -->
+          </ul>
+        </div>
+      </div>
+    </div>
+
+    <!-- Related Products -->
+    <section class="related-section">
+      <div class="section-header">
+        <div>
+          <h3 class="section-title">Produk Terkait Lainnya</h3>
+          <p class="section-subtitle">Rekomendasi sneakers favorit untuk Anda</p>
+        </div>
+        <div>
+          <a href="products.html" class="btn btn-secondary">Lihat Semua</a>
+        </div>
+      </div>
+      <div class="products-grid" id="related-products-grid">
+        <!-- Dynamic related products -->
+      </div>
+    </section>
+  </main>
+
+  <!-- ==================== FOOTER ==================== -->
+  <footer id="footer" class="site-footer">
+    <div class="footer-top">
+      <div class="footer-brand">
+        <div class="footer-logo-wrap">
+          <img src="https://aliffarras.page.gd/wp-content/uploads/2026/11/download__2_-removebg-preview.png" alt="ALFRZ" class="footer-logo-img">
+          <span class="footer-brand-title">ALFRZ</span>
+        </div>
+        <p class="footer-tagline">Katalog sneakers terlengkap!</p>
+      </div>
+
+      <div class="footer-social-box">
+        <a href="#" aria-label="Facebook" class="social-btn">
+          <svg width="18" height="18" fill="currentColor" viewBox="0 0 24 24"><path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/></svg>
+        </a>
+        <a href="#" aria-label="X / Twitter" class="social-btn">
+          <svg width="18" height="18" fill="currentColor" viewBox="0 0 24 24"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
+        </a>
+        <a href="#" aria-label="LinkedIn" class="social-btn">
+          <svg width="18" height="18" fill="currentColor" viewBox="0 0 24 24"><path d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z"/></svg>
+        </a>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <div class="footer-container">
+        <p class="copyright-text">Copyright &copy; 2026 ALFRZ - Authentic Sneakers Store</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Search & Login Modals -->
+  <div id="search-modal" class="modal-overlay">
+    <div class="search-modal-content">
+      <button id="search-close-btn" class="modal-close-btn">&times;</button>
+      <div class="search-box">
+        <input type="text" id="search-input" placeholder="Start typing to search..." autocomplete="off">
+        <button id="search-submit-btn" class="btn btn-primary search-submit">Search</button>
+      </div>
+      <div id="search-results" class="search-results-list"></div>
+    </div>
+  </div>
+
+  <div id="login-modal" class="modal-overlay">
+    <div class="login-modal-card">
+      <button id="login-close-btn" class="modal-close-btn">&times;</button>
+      <h3 class="modal-title">Sign In to ALFRZ</h3>
+      <form id="login-form" class="modal-form">
+        <div class="form-group">
+          <label for="username">Username or Email Address</label>
+          <input type="text" id="username" required placeholder="your.email@example.com">
+        </div>
+        <div class="form-group">
+          <label for="password">Password</label>
+          <div class="password-wrapper">
+            <input type="password" id="password" required placeholder="••••••••">
+            <button type="button" id="toggle-pw-btn" class="btn-toggle-pw">👁</button>
+          </div>
+        </div>
+        <button type="submit" class="btn btn-primary btn-block">Log In</button>
+      </form>
+    </div>
+  </div>
+
+  <div id="toast" class="toast"></div>
+
+  <!-- Scripts -->
+  <script src="js/data.js"></script>
+  <script src="js/cart.js"></script>
+  <script src="script.js"></script>
+  <script>
+    document.addEventListener('DOMContentLoaded', () => {
+      const urlParams = new URLSearchParams(window.location.search);
+      const productId = urlParams.get('id') || 'adidas-superstar-white';
+
+      const product = PRODUCTS_DATA.find(p => p.id === productId) || PRODUCTS_DATA[0];
+
+      // Update Page Title & Breadcrumb
+      document.title = `${product.name} – ALFRZ Sneakers`;
+      document.getElementById('crumb-product-name').textContent = product.name;
+
+      // Update Info
+      document.getElementById('detail-brand').textContent = product.brand.toUpperCase();
+      document.getElementById('detail-title').textContent = product.name;
+      document.getElementById('detail-main-img').src = product.image;
+      document.getElementById('detail-main-img').alt = product.name;
+      document.getElementById('detail-desc').textContent = product.description;
+      document.getElementById('detail-price-sale').textContent = formatRupiah(product.price);
+
+      if (product.originalPrice) {
+        document.getElementById('detail-price-original').textContent = formatRupiah(product.originalPrice);
+        const discount = Math.round(((product.originalPrice - product.price) / product.originalPrice) * 100);
+        document.getElementById('detail-discount-pill').textContent = `HEMAT ${discount}%`;
+      } else {
+        document.getElementById('detail-price-original').style.display = 'none';
+        document.getElementById('detail-discount-pill').style.display = 'none';
+      }
+
+      if (!product.sale) {
+        document.getElementById('detail-sale-badge').style.display = 'none';
+      }
+
+      // Render Sizes
+      const sizesContainer = document.getElementById('detail-sizes');
+      let selectedSize = product.sizes[0];
+
+      sizesContainer.innerHTML = product.sizes.map((size, idx) => `
+        <button class="size-pill ${idx === 0 ? 'active' : ''}" data-size="${size}">${size}</button>
+      `).join('');
+
+      sizesContainer.querySelectorAll('.size-pill').forEach(pill => {
+        pill.addEventListener('click', (e) => {
+          sizesContainer.querySelectorAll('.size-pill').forEach(p => p.classList.remove('active'));
+          e.target.classList.add('active');
+          selectedSize = parseInt(e.target.getAttribute('data-size'));
+        });
+      });
+
+      // Render Features
+      const featuresList = document.getElementById('detail-features-list');
+      if (product.features && product.features.length > 0) {
+        featuresList.innerHTML = product.features.map(f => `<li>${f}</li>`).join('');
+      } else {
+        featuresList.innerHTML = '<li>Produk original bergaransi resmi.</li>';
+      }
+
+      // Quantity Logic
+      const qtyInput = document.getElementById('qty-input');
+      document.getElementById('qty-minus').addEventListener('click', () => {
+        let val = parseInt(qtyInput.value) || 1;
+        if (val > 1) qtyInput.value = val - 1;
+      });
+      document.getElementById('qty-plus').addEventListener('click', () => {
+        let val = parseInt(qtyInput.value) || 1;
+        if (val < 10) qtyInput.value = val + 1;
+      });
+
+      // Add to Cart
+      document.getElementById('btn-add-to-cart').addEventListener('click', () => {
+        const qty = parseInt(qtyInput.value) || 1;
+        Cart.addItem(product.id, selectedSize, qty);
+      });
+
+      // Buy Now
+      document.getElementById('btn-buy-now').addEventListener('click', () => {
+        const qty = parseInt(qtyInput.value) || 1;
+        Cart.addItem(product.id, selectedSize, qty);
+        setTimeout(() => {
+          alert(`Melanjutkan ke proses checkout untuk ${qty}x ${product.name} (Ukuran: ${selectedSize}) - Total: ${formatRupiah(product.price * qty)}`);
+        }, 300);
+      });
+
+      // Render Related Products
+      const relatedGrid = document.getElementById('related-products-grid');
+      const related = PRODUCTS_DATA.filter(p => p.id !== product.id).slice(0, 3);
+
+      relatedGrid.innerHTML = related.map(rel => `
+        <article class="product-card">
+          <a href="product-detail.html?id=${rel.id}" class="product-thumbnail">
+            ${rel.sale ? '<span class="badge-sale">SALE</span>' : ''}
+            <img src="${rel.image}" alt="${rel.name}" class="product-img">
+          </a>
+          <div class="product-info">
+            <span class="product-category">${rel.brand.toUpperCase()}</span>
+            <h4 class="product-name">
+              <a href="product-detail.html?id=${rel.id}">${rel.name}</a>
+            </h4>
+            <div class="product-price">
+              ${rel.originalPrice ? `<span class="price-original">${formatRupiah(rel.originalPrice)}</span>` : ''}
+              <span class="price-sale">${formatRupiah(rel.price)}</span>
+            </div>
+            <button class="btn btn-add-cart" onclick="Cart.addItem('${rel.id}')">Add to cart</button>
+          </div>
+        </article>
+      `).join('');
+    });
+  </script>
+</body>
+</html>

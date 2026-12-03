@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0">
+  <title>About Us – ALFRZ Sneakers</title>
+  
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+  
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="page-about">
+
+  <!-- ==================== HEADER ==================== -->
+  <header id="header" class="site-header solid-header">
+    <div class="header-container">
+      <a href="index.html" class="header-logo" aria-label="ALFRZ Home">
+        <img src="https://aliffarras.page.gd/wp-content/uploads/2026/11/download__2_-removebg-preview.png" alt="ALFRZ Logo" class="logo-img">
+        <span class="logo-fallback-text">ALFRZ</span>
+      </a>
+
+      <nav class="main-nav" aria-label="Main Navigation">
+        <ul class="nav-list">
+          <li><a href="index.html" class="nav-link">Home</a></li>
+          <li><a href="products.html" class="nav-link">Products</a></li>
+          <li><a href="about.html" class="nav-link active">About Us</a></li>
+          <li><a href="contact.html" class="nav-link">Contact Us</a></li>
+        </ul>
+      </nav>
+
+      <div class="header-actions">
+        <button id="search-btn" class="action-btn" aria-label="Open Search">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line></svg>
+        </button>
+
+        <button id="account-btn" class="action-btn" aria-label="Login / Account">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path><circle cx="12" cy="7" r="4"></circle></svg>
+        </button>
+
+        <a href="cart.html" id="cart-btn" class="action-btn cart-btn" aria-label="Shopping Cart">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"></path><line x1="3" y1="6" x2="21" y2="6"></line><path d="M16 10a4 4 0 0 1-8 0"></path></svg>
+          <span class="cart-badge">0</span>
+        </a>
+
+        <button id="mobile-menu-toggle" class="mobile-toggle" aria-label="Toggle Navigation Menu">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="3" y1="12" x2="21" y2="12"></line><line x1="3" y1="6" x2="21" y2="6"></line><line x1="3" y1="18" x2="21" y2="18"></line></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Drawer -->
+  <div id="mobile-drawer" class="mobile-drawer">
+    <div class="drawer-header">
+      <div class="drawer-brand">
+        <img src="https://aliffarras.page.gd/wp-content/uploads/2026/11/download__2_-removebg-preview.png" alt="ALFRZ Logo" class="drawer-logo-img">
+        <span class="drawer-logo-text">ALFRZ</span>
+      </div>
+      <button id="drawer-close-btn" class="drawer-close">&times;</button>
+    </div>
+    <ul class="drawer-nav">
+      <li><a href="index.html" class="drawer-link">Home</a></li>
+      <li><a href="products.html" class="drawer-link">Products</a></li>
+      <li><a href="about.html" class="drawer-link active">About Us</a></li>
+      <li><a href="contact.html" class="drawer-link">Contact Us</a></li>
+    </ul>
+    <div class="drawer-actions">
+      <button id="drawer-login-btn" class="btn btn-secondary drawer-btn">Login / Akun</button>
+    </div>
+  </div>
+  <div id="drawer-backdrop" class="drawer-backdrop"></div>
+
+  <!-- Page Title Banner -->
+  <section class="page-title-banner">
+    <div class="page-title-container">
+      <nav class="breadcrumbs">
+        <a href="index.html">HOME</a>
+        <span class="separator">/</span>
+        <span class="current">ABOUT US</span>
+      </nav>
+      <h1 class="page-h1">Tentang ALFRZ</h1>
+      <p class="page-desc">Dedikasi kami untuk menghadirkan kultur sneakers autentik, cerita sejarah, dan kurasi rilisan terbaik.</p>
+    </div>
+  </section>
+
+  <!-- Story & Fun Fact Section -->
+  <main class="section-container about-content-wrap">
+    <div class="about-grid">
+      <div class="about-text-col">
+        <span class="detail-brand-tag">SEJARAH & FILOSOFI</span>
+        <h2 class="about-heading">Dari Sepatu Kulit Tertua Hingga Budaya Streetwear Modern</h2>
+        <p class="about-para">
+          Tahukah Anda bahwa sepatu kulit tertua di dunia yang pernah ditemukan para arkeolog adalah <strong>Areni-1 Shoe</strong> di Armenia, yang telah berusia lebih dari 5.500 tahun? Sejak ribuan tahun lalu, alas kaki bukan sekadar pelindung telapak kaki dari bebatuan tajam, melainkan simbol peradaban, mobilitas, dan identitas diri.
+        </p>
+        <p class="about-para">
+          Di era modern, sneaker telah bertransformasi menjadi bahasa global yang melintasi dunia olahraga, musik, seni, dan gaya hidup. <strong>ALFRZ</strong> lahir dari kecintaan mendalam terhadap kultur ini di Surakarta (Solo). Kami percaya bahwa setiap lekuk sol, siluet siluet klasik, dan material inovatif seperti GORE-TEX memiliki cerita berharga yang pantas dirayakan.
+        </p>
+        <div class="about-stats-row">
+          <div class="stat-box">
+            <span class="stat-number">100%</span>
+            <span class="stat-label">Autentik & BNIB</span>
+          </div>
+          <div class="stat-box">
+            <span class="stat-number">10+</span>
+            <span class="stat-label">Hari Garansi Tukar</span>
+          </div>
+          <div class="stat-box">
+            <span class="stat-number">24/7</span>
+            <span class="stat-label">Dukungan Konsumen</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="about-media-col">
+        <div class="about-image-card">
+          <img src="https://aliffarras.page.gd/wp-content/uploads/2026/11/Instagram-removebg-preview.png" alt="Adidas Superstar ALFRZ" class="about-feature-img">
+        </div>
+      </div>
+    </div>
+
+    <!-- Core Values / Pillars -->
+    <div class="pillars-section">
+      <div class="section-header center-header">
+        <h3 class="section-title">Nilai Utama Kami</h3>
+        <p class="section-subtitle">Tiga pilar yang menjadi komitmen ALFRZ bagi setiap pelanggan</p>
+      </div>
+
+      <div class="pillars-grid">
+        <div class="pillar-card">
+          <div class="pillar-icon">
+            <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path></svg>
+          </div>
+          <h4>Jaminan Keaslian Mutlak</h4>
+          <p>Setiap pasang sepatu melalui proses pemeriksaan fisik ketat (*legit check*) sebelum dikirimkan kepada Anda.</p>
+        </div>
+
+        <div class="pillar-card">
+          <div class="pillar-icon">
+            <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"></circle><path d="M8 14s1.5 2 4 2 4-2 4-2"></path><line x1="9" y1="9" x2="9.01" y2="9"></line><line x1="15" y1="9" x2="15.01" y2="9"></line></svg>
+          </div>
+          <h4>Kurasi Model Pilihan</h4>
+          <p>Kami hanya menghadirkan siluet rilisan favorit dan ikonik yang memiliki nilai estetika serta kenyamanan tinggi.</p>
+        </div>
+
+        <div class="pillar-card">
+          <div class="pillar-icon">
+            <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="1" y="3" width="15" height="13"></rect><polygon points="16 8 20 8 23 11 23 16 16 16 16 8"></polygon><circle cx="5.5" cy="18.5" r="2.5"></circle><circle cx="18.5" cy="18.5" r="2.5"></circle></svg>
+          </div>
+          <h4>Layanan Personal WhatsApp</h4>
+          <p>Konsultasi ukuran dan pemesanan cepat langsung ke nomor resmi kami tanpa ribet pendaftaran akun rumit.</p>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <!-- ==================== LATEST NEWS SECTION ==================== -->
+  <section class="section-container" id="news">
+    <div class="section-header">
+      <div class="header-left">
+        <h3 class="section-title">Latest News</h3>
+        <p class="section-subtitle">Artikel Sneakers</p>
+      </div>
+      <div class="header-right">
+        <a href="blog.html" class="btn btn-secondary">View All</a>
+      </div>
+    </div>
+
+    <div class="articles-grid">
+      <!-- Article 1 -->
+      <article class="article-card">
+        <a href="article-detail.html?id=persaingan-adidas-dan-nike" class="article-thumbnail">
+          <img 
+            src="https://aliffarras.page.gd/wp-content/uploads/2026/11/adidas-nike-768x513.jpg" 
+            alt="Persaingan antara Adidas dan Nike" 
+            class="article-img"
+          >
+        </a>
+        <div class="article-body">
+          <span class="article-category">RIVALITAS SNEAKERS</span>
+          <h4 class="article-title"><a href="article-detail.html?id=persaingan-adidas-dan-nike">Persaingan antara Adidas dan Nike</a></h4>
+          <p class="article-excerpt">
+            Persaingan antara Adidas dan Nike adalah rivalitas yang ”abadi”, selayaknya dua raksasa yang saling menguji inovasi dan pengaruh budaya…
+          </p>
+          <a href="article-detail.html?id=persaingan-adidas-dan-nike" class="btn btn-read-more">Read More</a>
+        </div>
+      </article>
+
+      <!-- Article 2 -->
+      <article class="article-card">
+        <a href="article-detail.html?id=sejarah-nike-arti-logo" class="article-thumbnail dark-thumb">
+          <img 
+            src="https://aliffarras.page.gd/wp-content/uploads/2026/11/The-Nike-Swoosh-is-certainly-the-most-famous-brand-logo-in-sportswear-and-one-of-the-most-famous-in-the-world_.jpg" 
+            alt="Sejarah Nike hingga Arti Logonya yang Unik" 
+            class="article-img"
+          >
+        </a>
+        <div class="article-body">
+          <span class="article-category">SEJARAH BRAND</span>
+          <h4 class="article-title"><a href="article-detail.html?id=sejarah-nike-arti-logo">Sejarah Nike hingga Arti Logonya yang Unik</a></h4>
+          <p class="article-excerpt">
+            Nike memiliki logo yang sangat ikonik yaitu berupa centang yang melambangkan sayap dewi kemenangan Yunani Kuno…
+          </p>
+          <a href="article-detail.html?id=sejarah-nike-arti-logo" class="btn btn-read-more">Read More</a>
+        </div>
+      </article>
+
+      <!-- Article 3 -->
+      <article class="article-card">
+        <a href="article-detail.html?id=vans-sepatu-badut" class="article-thumbnail">
+          <img 
+            src="https://aliffarras.page.gd/wp-content/uploads/2026/11/vans-sepatu-badut-768x430.jpg" 
+            alt="Vans pernah membuat Sepatu Badut" 
+            class="article-img"
+          >
+        </a>
+        <div class="article-body">
+          <span class="article-category">CERITA UNIK</span>
+          <h4 class="article-title"><a href="article-detail.html?id=vans-sepatu-badut">Vans pernah membuat Sepatu Badut</a></h4>
+          <p class="article-excerpt">
+            Sebagai merek yang mengakar di ranah skateboard, Vans menancapkan dominasi dengan berbagai eksperimen desain unik di masa lalu…
+          </p>
+          <a href="article-detail.html?id=vans-sepatu-badut" class="btn btn-read-more">Read More</a>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer id="footer" class="site-footer">
+    <div class="footer-top">
+      <div class="footer-brand">
+        <div class="footer-logo-wrap">
+          <img src="https://aliffarras.page.gd/wp-content/uploads/2026/11/download__2_-removebg-preview.png" alt="ALFRZ" class="footer-logo-img">
+          <span class="footer-brand-title">ALFRZ</span>
+        </div>
+        <p class="footer-tagline">Katalog sneakers terlengkap!</p>
+      </div>
+      <div class="footer-social-box">
+        <a href="#" class="social-btn" aria-label="Facebook"><svg width="18" height="18" fill="currentColor" viewBox="0 0 24 24"><path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/></svg></a>
+        <a href="#" class="social-btn" aria-label="Twitter"><svg width="18" height="18" fill="currentColor" viewBox="0 0 24 24"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg></a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <div class="footer-container">
+        <p class="copyright-text">Copyright &copy; 2026 ALFRZ - Authentic Sneakers Store</p>
+      </div>
+    </div>
+  </footer>
+
+  <div id="search-modal" class="modal-overlay">
+    <div class="search-modal-content">
+      <button id="search-close-btn" class="modal-close-btn">&times;</button>
+      <div class="search-box">
+        <input type="text" id="search-input" placeholder="Start typing to search..." autocomplete="off">
+        <button id="search-submit-btn" class="btn btn-primary search-submit">Search</button>
+      </div>
+      <div id="search-results" class="search-results-list"></div>
+    </div>
+  </div>
+
+  <div id="login-modal" class="modal-overlay">
+    <div class="login-modal-card">
+      <button id="login-close-btn" class="modal-close-btn">&times;</button>
+      <h3 class="modal-title">Sign In to ALFRZ</h3>
+      <form id="login-form" class="modal-form">
+        <div class="form-group">
+          <label for="username">Username or Email Address</label>
+          <input type="text" id="username" required placeholder="your.email@example.com">
+        </div>
+        <div class="form-group">
+          <label for="password">Password</label>
+          <input type="password" id="password" required placeholder="••••••••">
+        </div>
+        <button type="submit" class="btn btn-primary btn-block">Log In</button>
+      </form>
+    </div>
+  </div>
+
+  <div id="toast" class="toast"></div>
+
+  <script src="js/data.js"></script>
+  <script src="js/cart.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>

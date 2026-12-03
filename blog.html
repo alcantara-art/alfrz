@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0">
+  <title>Blog & Berita Sneakers – ALFRZ</title>
+  
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+  
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="page-blog">
+
+  <!-- ==================== HEADER ==================== -->
+  <header id="header" class="site-header solid-header">
+    <div class="header-container">
+      <a href="index.html" class="header-logo" aria-label="ALFRZ Home">
+        <img src="https://aliffarras.page.gd/wp-content/uploads/2026/11/download__2_-removebg-preview.png" alt="ALFRZ Logo" class="logo-img">
+        <span class="logo-fallback-text">ALFRZ</span>
+      </a>
+
+      <nav class="main-nav" aria-label="Main Navigation">
+        <ul class="nav-list">
+          <li><a href="index.html" class="nav-link">Home</a></li>
+          <li><a href="products.html" class="nav-link">Products</a></li>
+          <li><a href="about.html" class="nav-link">About Us</a></li>
+          <li><a href="contact.html" class="nav-link">Contact Us</a></li>
+        </ul>
+      </nav>
+
+      <div class="header-actions">
+        <button id="search-btn" class="action-btn" aria-label="Open Search">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line></svg>
+        </button>
+
+        <button id="account-btn" class="action-btn" aria-label="Login / Account">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path><circle cx="12" cy="7" r="4"></circle></svg>
+        </button>
+
+        <a href="cart.html" id="cart-btn" class="action-btn cart-btn" aria-label="Shopping Cart">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"></path><line x1="3" y1="6" x2="21" y2="6"></line><path d="M16 10a4 4 0 0 1-8 0"></path></svg>
+          <span class="cart-badge">0</span>
+        </a>
+
+        <button id="mobile-menu-toggle" class="mobile-toggle" aria-label="Toggle Navigation Menu">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="3" y1="12" x2="21" y2="12"></line><line x1="3" y1="6" x2="21" y2="6"></line><line x1="3" y1="18" x2="21" y2="18"></line></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Drawer -->
+  <div id="mobile-drawer" class="mobile-drawer">
+    <div class="drawer-header">
+      <div class="drawer-brand">
+        <img src="https://aliffarras.page.gd/wp-content/uploads/2026/11/download__2_-removebg-preview.png" alt="ALFRZ Logo" class="drawer-logo-img">
+        <span class="drawer-logo-text">ALFRZ</span>
+      </div>
+      <button id="drawer-close-btn" class="drawer-close">&times;</button>
+    </div>
+    <ul class="drawer-nav">
+      <li><a href="index.html" class="drawer-link">Home</a></li>
+      <li><a href="products.html" class="drawer-link">Products</a></li>
+      <li><a href="about.html" class="drawer-link">About Us</a></li>
+      <li><a href="contact.html" class="drawer-link">Contact Us</a></li>
+    </ul>
+    <div class="drawer-actions">
+      <button id="drawer-login-btn" class="btn btn-secondary drawer-btn">Login / Akun</button>
+    </div>
+  </div>
+  <div id="drawer-backdrop" class="drawer-backdrop"></div>
+
+  <!-- Page Title Banner -->
+  <section class="page-title-banner">
+    <div class="page-title-container">
+      <nav class="breadcrumbs">
+        <a href="index.html">HOME</a>
+        <span class="separator">/</span>
+        <span class="current">BLOG</span>
+      </nav>
+      <h1 class="page-h1">Artikel & Berita Sneakers</h1>
+      <p class="page-desc">Kisah di balik logo legendaris, sejarah persaingan raksasa olahraga, hingga rilisan siluet sneakers terkini.</p>
+    </div>
+  </section>
+
+  <!-- Main Blog Grid -->
+  <main class="section-container blog-catalog-wrap">
+    <div class="articles-grid" id="blog-grid-container">
+      <!-- Populated via JavaScript from ARTICLES_DATA -->
+    </div>
+  </main>
+
+  <!-- Footer -->
+  <footer id="footer" class="site-footer">
+    <div class="footer-top">
+      <div class="footer-brand">
+        <div class="footer-logo-wrap">
+          <img src="https://aliffarras.page.gd/wp-content/uploads/2026/11/download__2_-removebg-preview.png" alt="ALFRZ" class="footer-logo-img">
+          <span class="footer-brand-title">ALFRZ</span>
+        </div>
+        <p class="footer-tagline">Katalog sneakers terlengkap!</p>
+      </div>
+      <div class="footer-social-box">
+        <a href="#" class="social-btn" aria-label="Facebook"><svg width="18" height="18" fill="currentColor" viewBox="0 0 24 24"><path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/></svg></a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <div class="footer-container">
+        <p class="copyright-text">Copyright &copy; 2026 ALFRZ - Authentic Sneakers Store</p>
+      </div>
+    </div>
+  </footer>
+
+  <div id="search-modal" class="modal-overlay">
+    <div class="search-modal-content">
+      <button id="search-close-btn" class="modal-close-btn">&times;</button>
+      <div class="search-box">
+        <input type="text" id="search-input" placeholder="Start typing to search..." autocomplete="off">
+        <button id="search-submit-btn" class="btn btn-primary search-submit">Search</button>
+      </div>
+      <div id="search-results" class="search-results-list"></div>
+    </div>
+  </div>
+
+  <div id="toast" class="toast"></div>
+
+  <script src="js/data.js"></script>
+  <script src="js/cart.js"></script>
+  <script src="script.js"></script>
+  <script>
+    document.addEventListener('DOMContentLoaded', () => {
+      const grid = document.getElementById('blog-grid-container');
+      if (typeof ARTICLES_DATA !== 'undefined' && grid) {
+        grid.innerHTML = ARTICLES_DATA.map(article => `
+          <article class="article-card">
+            <a href="article-detail.html?id=${article.id}" class="article-thumbnail">
+              <img src="${article.image}" alt="${article.title}" class="article-img">
+            </a>
+            <div class="article-body">
+              <span class="article-category">${article.category}</span>
+              <h4 class="article-title">
+                <a href="article-detail.html?id=${article.id}">${article.title}</a>
+              </h4>
+              <p class="article-excerpt">${article.excerpt}</p>
+              <div class="article-meta-foot">
+                <span class="article-date">${article.date}</span>
+                <a href="article-detail.html?id=${article.id}" class="btn btn-read-more">Read More</a>
+              </div>
+            </div>
+          </article>
+        `).join('');
+      }
+    });
+  </script>
+</body>
+</html>

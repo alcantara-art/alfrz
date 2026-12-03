@@ -1,0 +1,305 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0">
+  <title>Products – ALFRZ Sneakers</title>
+  
+  <!-- Google Fonts: Poppins -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+  
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="page-products">
+
+  <!-- ==================== HEADER ==================== -->
+  <header id="header" class="site-header solid-header">
+    <div class="header-container">
+      <!-- Left: Brand Logo -->
+      <a href="index.html" class="header-logo" aria-label="ALFRZ Home">
+        <img src="https://aliffarras.page.gd/wp-content/uploads/2026/11/download__2_-removebg-preview.png" alt="ALFRZ Logo" class="logo-img">
+        <span class="logo-fallback-text">ALFRZ</span>
+      </a>
+
+      <!-- Center: Navigation Links -->
+      <nav class="main-nav" aria-label="Main Navigation">
+        <ul class="nav-list">
+          <li><a href="index.html" class="nav-link">Home</a></li>
+          <li><a href="products.html" class="nav-link active">Products</a></li>
+          <li><a href="about.html" class="nav-link">About Us</a></li>
+          <li><a href="contact.html" class="nav-link">Contact Us</a></li>
+        </ul>
+      </nav>
+
+      <!-- Right: Action Icons -->
+      <div class="header-actions">
+        <button id="search-btn" class="action-btn" aria-label="Open Search">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <circle cx="11" cy="11" r="8"></circle>
+            <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+          </svg>
+        </button>
+
+        <button id="account-btn" class="action-btn" aria-label="Login / Account">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path>
+            <circle cx="12" cy="7" r="4"></circle>
+          </svg>
+        </button>
+
+        <a href="cart.html" id="cart-btn" class="action-btn cart-btn" aria-label="Shopping Cart">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"></path>
+            <line x1="3" y1="6" x2="21" y2="6"></line>
+            <path d="M16 10a4 4 0 0 1-8 0"></path>
+          </svg>
+          <span class="cart-badge">0</span>
+        </a>
+
+        <button id="mobile-menu-toggle" class="mobile-toggle" aria-label="Toggle Navigation Menu">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <line x1="3" y1="12" x2="21" y2="12"></line>
+            <line x1="3" y1="6" x2="21" y2="6"></line>
+            <line x1="3" y1="18" x2="21" y2="18"></line>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Drawer -->
+  <div id="mobile-drawer" class="mobile-drawer">
+    <div class="drawer-header">
+      <div class="drawer-brand">
+        <img src="https://aliffarras.page.gd/wp-content/uploads/2026/11/download__2_-removebg-preview.png" alt="ALFRZ Logo" class="drawer-logo-img">
+        <span class="drawer-logo-text">ALFRZ</span>
+      </div>
+      <button id="drawer-close-btn" class="drawer-close">&times;</button>
+    </div>
+    <ul class="drawer-nav">
+      <li><a href="index.html" class="drawer-link">Home</a></li>
+      <li><a href="products.html" class="drawer-link active">Products</a></li>
+      <li><a href="about.html" class="drawer-link">About Us</a></li>
+      <li><a href="contact.html" class="drawer-link">Contact Us</a></li>
+      <li><a href="blog.html" class="drawer-link">Blog</a></li>
+      <li><a href="cart.html" class="drawer-link">Keranjang Belanja</a></li>
+    </ul>
+    <div class="drawer-actions">
+      <button id="drawer-login-btn" class="btn btn-secondary drawer-btn">Login / Akun</button>
+    </div>
+  </div>
+  <div id="drawer-backdrop" class="drawer-backdrop"></div>
+
+  <!-- ==================== PAGE HERO BANNER ==================== -->
+  <section class="page-title-banner">
+    <div class="page-title-container">
+      <nav class="breadcrumbs">
+        <a href="index.html">HOME</a>
+        <span class="separator">/</span>
+        <span class="current">PRODUCTS</span>
+      </nav>
+      <h1 class="page-h1" id="catalog-page-title">Katalog Produk</h1>
+      <p class="page-desc">Temukan siluet sneakers autentik pilihan dari Adidas, New Balance, hingga Salomon.</p>
+    </div>
+  </section>
+
+  <!-- ==================== CATALOG CONTROLS & GRID ==================== -->
+  <main class="section-container catalog-section">
+    <!-- Filter Bar -->
+    <div class="catalog-toolbar">
+      <!-- Category Tabs -->
+      <div class="category-tabs" id="category-tabs">
+        <button class="cat-tab-btn active" data-brand="all">Semua Produk</button>
+        <button class="cat-tab-btn" data-brand="Adidas">Adidas</button>
+        <button class="cat-tab-btn" data-brand="New Balance">New Balance</button>
+        <button class="cat-tab-btn" data-brand="Salomon">Salomon</button>
+      </div>
+
+      <!-- Right Controls: Sort Dropdown -->
+      <div class="sort-wrapper">
+        <label for="sort-select">Urutkan:</label>
+        <select id="sort-select" class="sort-select">
+          <option value="default">Default</option>
+          <option value="price-asc">Harga: Rendah ke Tinggi</option>
+          <option value="price-desc">Harga: Tinggi ke Rendah</option>
+          <option value="name-asc">Nama: A - Z</option>
+        </select>
+      </div>
+    </div>
+
+    <!-- Product Count Feedback -->
+    <div class="catalog-summary">
+      <span id="product-count-text">Menampilkan semua produk</span>
+    </div>
+
+    <!-- Grid Container -->
+    <div class="products-grid" id="catalog-grid">
+      <!-- Populated dynamically via JS -->
+    </div>
+  </main>
+
+  <!-- ==================== FOOTER ==================== -->
+  <footer id="footer" class="site-footer">
+    <div class="footer-top">
+      <div class="footer-brand">
+        <div class="footer-logo-wrap">
+          <img src="https://aliffarras.page.gd/wp-content/uploads/2026/11/download__2_-removebg-preview.png" alt="ALFRZ" class="footer-logo-img">
+          <span class="footer-brand-title">ALFRZ</span>
+        </div>
+        <p class="footer-tagline">Katalog sneakers terlengkap!</p>
+      </div>
+
+      <div class="footer-social-box">
+        <a href="#" aria-label="Facebook" class="social-btn">
+          <svg width="18" height="18" fill="currentColor" viewBox="0 0 24 24"><path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/></svg>
+        </a>
+        <a href="#" aria-label="X / Twitter" class="social-btn">
+          <svg width="18" height="18" fill="currentColor" viewBox="0 0 24 24"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
+        </a>
+        <a href="#" aria-label="LinkedIn" class="social-btn">
+          <svg width="18" height="18" fill="currentColor" viewBox="0 0 24 24"><path d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z"/></svg>
+        </a>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <div class="footer-container">
+        <p class="copyright-text">Copyright &copy; 2026 ALFRZ - Authentic Sneakers Store</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Search & Login Modals -->
+  <div id="search-modal" class="modal-overlay">
+    <div class="search-modal-content">
+      <button id="search-close-btn" class="modal-close-btn">&times;</button>
+      <div class="search-box">
+        <input type="text" id="search-input" placeholder="Start typing to search..." autocomplete="off">
+        <button id="search-submit-btn" class="btn btn-primary search-submit">Search</button>
+      </div>
+      <div id="search-results" class="search-results-list"></div>
+    </div>
+  </div>
+
+  <div id="login-modal" class="modal-overlay">
+    <div class="login-modal-card">
+      <button id="login-close-btn" class="modal-close-btn">&times;</button>
+      <h3 class="modal-title">Sign In to ALFRZ</h3>
+      <form id="login-form" class="modal-form">
+        <div class="form-group">
+          <label for="username">Username or Email Address</label>
+          <input type="text" id="username" required placeholder="your.email@example.com">
+        </div>
+        <div class="form-group">
+          <label for="password">Password</label>
+          <div class="password-wrapper">
+            <input type="password" id="password" required placeholder="••••••••">
+            <button type="button" id="toggle-pw-btn" class="btn-toggle-pw">👁</button>
+          </div>
+        </div>
+        <button type="submit" class="btn btn-primary btn-block">Log In</button>
+      </form>
+    </div>
+  </div>
+
+  <div id="toast" class="toast"></div>
+
+  <!-- Scripts -->
+  <script src="js/data.js"></script>
+  <script src="js/cart.js"></script>
+  <script src="script.js"></script>
+  <script>
+    // Catalog specific script
+    document.addEventListener('DOMContentLoaded', () => {
+      const grid = document.getElementById('catalog-grid');
+      const tabs = document.querySelectorAll('.cat-tab-btn');
+      const sortSelect = document.getElementById('sort-select');
+      const countText = document.getElementById('product-count-text');
+      const pageTitle = document.getElementById('catalog-page-title');
+
+      const urlParams = new URLSearchParams(window.location.search);
+      const brandParam = urlParams.get('brand');
+
+      let currentBrand = 'all';
+      let currentSort = 'default';
+
+      if (brandParam) {
+        const matchedTab = Array.from(tabs).find(
+          t => t.getAttribute('data-brand').toLowerCase() === brandParam.toLowerCase()
+        );
+        if (matchedTab) {
+          currentBrand = matchedTab.getAttribute('data-brand');
+          tabs.forEach(t => t.classList.remove('active'));
+          matchedTab.classList.add('active');
+        }
+      }
+
+      function renderCatalog() {
+        let items = [...PRODUCTS_DATA];
+
+        // Filter by brand
+        if (currentBrand !== 'all') {
+          items = items.filter(item => item.brand.toLowerCase() === currentBrand.toLowerCase());
+          if (pageTitle) pageTitle.textContent = `Katalog ${currentBrand}`;
+        } else {
+          if (pageTitle) pageTitle.textContent = 'Katalog Produk';
+        }
+
+        // Sorting
+        if (currentSort === 'price-asc') {
+          items.sort((a, b) => a.price - b.price);
+        } else if (currentSort === 'price-desc') {
+          items.sort((a, b) => b.price - a.price);
+        } else if (currentSort === 'name-asc') {
+          items.sort((a, b) => a.name.localeCompare(b.name));
+        }
+
+        countText.textContent = `Menampilkan ${items.length} produk`;
+
+        if (items.length === 0) {
+          grid.innerHTML = '<p style="grid-column: 1/-1; text-align: center; padding: 50px 0; color: #4d5d6d;">Tidak ada produk yang cocok dengan kategori ini.</p>';
+          return;
+        }
+
+        grid.innerHTML = items.map(product => `
+          <article class="product-card">
+            <a href="product-detail.html?id=${product.id}" class="product-thumbnail">
+              ${product.sale ? '<span class="badge-sale">SALE</span>' : ''}
+              <img src="${product.image}" alt="${product.name}" class="product-img">
+            </a>
+            <div class="product-info">
+              <span class="product-category">${product.brand.toUpperCase()}</span>
+              <h4 class="product-name">
+                <a href="product-detail.html?id=${product.id}">${product.name}</a>
+              </h4>
+              <div class="product-price">
+                ${product.originalPrice ? `<span class="price-original">${formatRupiah(product.originalPrice)}</span>` : ''}
+                <span class="price-sale">${formatRupiah(product.price)}</span>
+              </div>
+              <button class="btn btn-add-cart" onclick="Cart.addItem('${product.id}')">Add to cart</button>
+            </div>
+          </article>
+        `).join('');
+      }
+
+      tabs.forEach(tab => {
+        tab.addEventListener('click', (e) => {
+          tabs.forEach(t => t.classList.remove('active'));
+          e.target.classList.add('active');
+          currentBrand = e.target.getAttribute('data-brand');
+          renderCatalog();
+        });
+      });
+
+      sortSelect.addEventListener('change', (e) => {
+        currentSort = e.target.value;
+        renderCatalog();
+      });
+
+      renderCatalog();
+    });
+  </script>
+</body>
+</html>
