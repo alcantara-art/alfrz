@@ -59,6 +59,25 @@ const PRODUCTS_DATA = [
       "Warna: Black / Ebony / Lunar Rock"
     ],
     sizes: [40, 41, 42, 43, 44]
+  },
+  {
+    id: "new-balance-1906r",
+    name: "New Balance 1906R",
+    brand: "New Balance",
+    category: "Retro Running / Lifestyle",
+    price: 2299000,
+    originalPrice: 2599000,
+    sale: true,
+    image: "images/new-balance-1906r.jpg",
+    description: "Siluet retro-running teknis ikonik dari tahun 2000-an yang memadukan upper mesh berpori warna putih dengan aksen hitam dan emas metalik. Dilengkapi bantalan N-ergy untuk kenyamanan maksimal sepanjang hari.",
+    features: [
+      "Upper mesh breathable dengan overlay sintetis hitam dan metalik",
+      "Bantalan tumit N-ergy untuk penyerapan benturan optimal",
+      "Midsole ACTEVA LITE yang ringan dan responsif",
+      "Stability Web pada outsole untuk dukungan lengkungan kaki",
+      "Warna: White / Black / Metallic Gold"
+    ],
+    sizes: [39, 40, 41, 42, 43, 44, 45]
   }
 ];
 

@@ -70,7 +70,8 @@ document.addEventListener('DOMContentLoaded', () => {
     return [
       { title: 'Adidas Superstar White', type: 'Product', link: 'product-detail.html?id=adidas-superstar-white' },
       { title: 'New Balance 470 Black Silver', type: 'Product', link: 'product-detail.html?id=new-balance-470-black-silver' },
-      { title: 'Salomon XT-6 Goretex', type: 'Product', link: 'product-detail.html?id=salomon-xt-6-goretex' }
+      { title: 'Salomon XT-6 Goretex', type: 'Product', link: 'product-detail.html?id=salomon-xt-6-goretex' },
+      { title: 'New Balance 1906R', type: 'Product', link: 'product-detail.html?id=new-balance-1906r' }
     ];
   };
 
