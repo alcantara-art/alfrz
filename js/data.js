@@ -59,25 +59,6 @@ const PRODUCTS_DATA = [
       "Warna: Black / Ebony / Lunar Rock"
     ],
     sizes: [40, 41, 42, 43, 44]
-  },
-  {
-    id: "new-balance-740-v2",
-    name: "New Balance 740 V2",
-    brand: "New Balance",
-    category: "Retro Running",
-    price: 1800000,
-    originalPrice: 2100000,
-    sale: true,
-    image: "https://aliffarras.page.gd/wp-content/uploads/2026/11/download__1_-removebg-preview.png",
-    description: "Siluet retro-running khas era 2000-an dengan perpaduan warna hitam, abu-abu, dan aksen metalik perak yang tegas. Desain sporty dengan kenyamanan bantalan sepanjang hari.",
-    features: [
-      "Desain arsip lari era 2000-an yang autentik",
-      "Bantalan sol EVA responsif dan ringan",
-      "Kombinasi material suede, mesh, dan kulit sintetis",
-      "Outsole karet berdaya cengkeram tinggi",
-      "Warna: Black / Grey / Metallic Silver"
-    ],
-    sizes: [39, 40, 41, 42, 43, 44, 45]
   }
 ];
 
