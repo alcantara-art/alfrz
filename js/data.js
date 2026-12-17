@@ -97,6 +97,44 @@ const PRODUCTS_DATA = [
       "Warna: Black / Ebony / Silver"
     ],
     sizes: [40, 41, 42, 43, 44]
+  },
+  {
+    id: "adidas-samba-og-black",
+    name: "Adidas Samba OG Black",
+    brand: "Adidas",
+    category: "Casual / Classic",
+    price: 1499000,
+    originalPrice: 1800000,
+    sale: true,
+    image: "images/adidas-samba-og-black.jpg",
+    description: "Siluet klasik abadi dari lapangan sepak bola indoor sejak 1950-an. Hadir dengan upper kulit hitam lembut, T-toe suede ikonik, 3-Stripes putih kontras, serta outsole karet gum klasik yang nyaman untuk gaya kasual sehari-hari.",
+    features: [
+      "Upper kulit full-grain premium dengan T-toe overlay suede",
+      "Lining sintetis lembut untuk kenyamanan sepanjang hari",
+      "Detail 3-Stripes bergerigi putih dan tulisan SAMBA emas metalik",
+      "Outsole karet gum klasik dengan daya cengkeram tinggi",
+      "Warna: Core Black / Cloud White / Gum"
+    ],
+    sizes: [39, 40, 41, 42, 43, 44]
+  },
+  {
+    id: "new-balance-made-in-usa-992",
+    name: "New Balance Made in USA 992",
+    brand: "New Balance",
+    category: "Heritage Running / Lifestyle",
+    price: 4500000,
+    originalPrice: 4999000,
+    sale: true,
+    image: "images/new-balance-made-in-usa-992.jpg",
+    description: "Siluet ikonik seri 99X buatan Amerika Serikat dengan perpaduan suede babi premium, mesh berpori warna abu-abu klasik, serta bantalan ABZORB SBS untuk kenyamanan dan stabilitas superior.",
+    features: [
+      "Made in USA dengan material suede dan mesh premium",
+      "Bantalan midsole ABZORB & ABZORB SBS pada tumit dan forefoot",
+      "Midsole ENCAP untuk dukungan dan daya tahan ekstra",
+      "Outsole karet Ndurance tahan abrasi",
+      "Warna: Grey / Silver / White"
+    ],
+    sizes: [39, 40, 41, 42, 43, 44, 45]
   }
 ];
 

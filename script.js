@@ -72,7 +72,9 @@ document.addEventListener('DOMContentLoaded', () => {
       { title: 'New Balance 470 Black Silver', type: 'Product', link: 'product-detail.html?id=new-balance-470-black-silver' },
       { title: 'Salomon XT-6 Goretex', type: 'Product', link: 'product-detail.html?id=salomon-xt-6-goretex' },
       { title: 'New Balance 1906R', type: 'Product', link: 'product-detail.html?id=new-balance-1906r' },
-      { title: 'Salomon XT-4 OG GORE-TEX', type: 'Product', link: 'product-detail.html?id=salomon-xt-4-og-gore-tex' }
+      { title: 'Salomon XT-4 OG GORE-TEX', type: 'Product', link: 'product-detail.html?id=salomon-xt-4-og-gore-tex' },
+      { title: 'Adidas Samba OG Black', type: 'Product', link: 'product-detail.html?id=adidas-samba-og-black' },
+      { title: 'New Balance Made in USA 992', type: 'Product', link: 'product-detail.html?id=new-balance-made-in-usa-992' }
     ];
   };
 
