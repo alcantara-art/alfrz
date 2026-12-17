@@ -78,6 +78,25 @@ const PRODUCTS_DATA = [
       "Warna: White / Black / Metallic Gold"
     ],
     sizes: [39, 40, 41, 42, 43, 44, 45]
+  },
+  {
+    id: "salomon-xt-4-og-gore-tex",
+    name: "Salomon XT-4 OG GORE-TEX",
+    brand: "Salomon",
+    category: "Trail Running / GORE-TEX",
+    price: 4700000,
+    originalPrice: 4799000,
+    sale: true,
+    image: "images/salomon-xt-4-og-gore-tex.jpg",
+    description: "Sepatu trail ikonik dengan desain arsip XT-4 yang dibekali membran tahan air GORE-TEX ePE dan rangka Agile Chassis™ Skeleton penuh. Memberikan stabilitas tinggi dan perlindungan optimal di medan basah maupun perkotaan.",
+    features: [
+      "Membran tahan air dan breathable GORE-TEX ePE",
+      "Full-length Agile Chassis™ Skeleton (ACS) untuk stabilitas maksimal",
+      "Upper ripstop mesh tahan abrasi dengan aksen grid reflektif",
+      "Sistem tali tarik cepat Quicklace™ dan outsole Mud Contagrip®",
+      "Warna: Black / Ebony / Silver"
+    ],
+    sizes: [40, 41, 42, 43, 44]
   }
 ];
 

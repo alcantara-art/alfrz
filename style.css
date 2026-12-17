@@ -1990,10 +1990,14 @@ button {
 }
 
 .contact-grid {
-  display: grid;
-  grid-template-columns: 1fr 1.1fr;
+  display: flex;
+  flex-direction: column;
   gap: 60px;
   margin-bottom: 80px;
+}
+
+.contact-section-block {
+  width: 100%;
 }
 
 .contact-heading {
@@ -2011,8 +2015,8 @@ button {
 }
 
 .contact-cards-list {
-  display: flex;
-  flex-direction: column;
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
   gap: 20px;
 }
 
@@ -2523,13 +2527,78 @@ button {
   color: #9aa5b1;
 }
 
+/* ==================== CUSTOMER SERVICE PAGE ==================== */
+.cs-main-wrap {
+  max-width: 860px;
+}
+
+.cs-notice-card {
+  display: flex;
+  align-items: flex-start;
+  gap: 18px;
+  background-color: rgba(91, 56, 237, 0.06);
+  border: 1px solid rgba(91, 56, 237, 0.22);
+  border-radius: 12px;
+  padding: 22px 24px;
+  margin-bottom: 32px;
+}
+
+.cs-notice-icon {
+  color: var(--color-primary);
+  flex-shrink: 0;
+  margin-top: 2px;
+}
+
+.cs-notice-body h4 {
+  font-size: 16px;
+  font-weight: 700;
+  color: var(--color-dark);
+  margin-bottom: 4px;
+}
+
+.cs-notice-body p {
+  font-size: 14px;
+  color: var(--color-body-text);
+  line-height: 1.6;
+}
+
+.cs-form-card .detail-brand-tag {
+  margin-bottom: 12px;
+}
+
+.cs-form-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px;
+}
+
+.cs-direct-links {
+  margin-top: 32px;
+  text-align: center;
+}
+
+.cs-direct-links p {
+  font-size: 14px;
+  color: var(--color-body-text);
+  margin-bottom: 14px;
+}
+
+.cs-quick-btns {
+  display: flex;
+  justify-content: center;
+  gap: 14px;
+  flex-wrap: wrap;
+}
+
 /* Responsive updates for subpages */
 @media (max-width: 900px) {
   .about-grid,
   .contact-grid,
-  .cart-layout {
+  .cart-layout,
+  .contact-cards-list,
+  .cs-form-row {
     grid-template-columns: 1fr;
-    gap: 40px;
+    gap: 24px;
   }
 
   .pillars-grid {
