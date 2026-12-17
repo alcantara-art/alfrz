@@ -2590,6 +2590,32 @@ button {
   flex-wrap: wrap;
 }
 
+/* ==================== HOME VIDEO SHOWCASE ==================== */
+.video-showcase-card {
+  background-color: var(--color-dark);
+  border-radius: var(--border-radius-card);
+  padding: 20px;
+  box-shadow: 0 18px 45px rgba(17, 21, 24, 0.14);
+}
+
+.video-player-wrap {
+  position: relative;
+  width: 100%;
+  border-radius: 10px;
+  overflow: hidden;
+  background-color: #000000;
+  display: flex;
+  justify-content: center;
+}
+
+.showcase-video {
+  width: 100%;
+  max-height: 560px;
+  display: block;
+  object-fit: contain;
+  background-color: #000000;
+}
+
 /* Responsive updates for subpages */
 @media (max-width: 900px) {
   .about-grid,
